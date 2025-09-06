@@ -1,0 +1,32 @@
+[
+    {
+        "by": "Shahidul Islam",
+        "date": "2025-09-06 10:30",
+        "msg": "Hello! I need help with my WordPress website. Can you review it?"
+    },
+    {
+        "by": "WP Reviewer",
+        "date": "2025-09-06 10:35",
+        "msg": "Sure! I'd be happy to help you with your WordPress site. What specific issues are you facing?"
+    },
+    {
+        "by": "Shahidul Islam",
+        "date": "2025-09-06 10:37",
+        "msg": "The page loading speed is quite slow and I'm getting some plugin conflicts."
+    },
+    {
+        "by": "WP Reviewer",
+        "date": "2025-09-06 10:40",
+        "msg": "Let me check your site. Slow loading can be due to several factors like large images, too many plugins, or hosting issues. Can you share your website URL?"
+    },
+    {
+        "by": "Shahidul Islam",
+        "date": "2025-09-06 10:42",
+        "msg": "Here's the URL: mywebsite.com. Also, I noticed the contact form isn't working properly."
+    },
+    {
+        "by": "WP Reviewer",
+        "date": "2025-09-06 10:45",
+        "msg": "I'll analyze your site for performance issues and check the contact form functionality. This might take a few minutes."
+    }
+]

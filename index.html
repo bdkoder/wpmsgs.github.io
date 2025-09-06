@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WordPress Review Team Conversations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h1>WordPress Review Team Conversations</h1>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <!-- Messages will be loaded here dynamically -->
+        </div>
+    </div>
+
+    <script>
+        // Messages data embedded directly in the HTML
+        const messages = [
+            {
+                "by": "Shahidul Islam",
+                "date": "2025-08-10 10:30",
+                "msg": "I uploaded a Plugin Maybe 10 August or before that."
+            },
+            {
+                "by": "WordPress Reviewer",
+                "date": "2025-08-14 5:33",
+                "msg": `[WordPress Plugin Directory] Rejection Explanation<ul>
+                <li>
+                    Plugins belonging to the same organization must be owned by the same account.
+                    </li>
+                    <li> In most cases, you can only have one submission at a time.
+                        </li>
+                    </ul>`
+            },
+            {
+                "by": "Shahidul Islam",
+                "date": "2025-08-18 08:49",
+                "msg": "Okay, then please guide me and there is no multiple submission."
+            },
+            {
+                "by": "WordPress Reviewer",
+                "date": "2025-08-23 03:23PM",
+                "msg": "Plugins must be uploaded from official accounts, not personal accounts. You are connected with multiple organizations and it's a core issue. You must have only one account."
+            },
+            {
+                "by": "Shahidul Islam",
+                "date": "2025-08-24 02:16PM",
+                "msg": "Yes, I have only 1 account. On the other hand, wowdevs is 100% not owned by me; it has more owners. So I can't use that account and also can't close my account. My personal account is bdkoder and I want to use this account for personal matters. Because possibly tomorrow wowdevs will not be mine."
+            }, 
+            {
+                "by": "WordPress Reviewer",
+                "date": "2025-08-25 11:10PM",
+                "msg": "Which plugins from your account do you believe must be transferred to the @wowdevs account?"
+            },
+            {
+                "by": "Shahidul Islam",
+                "date": "2025-08-26",
+                "msg": "I have completed the transfer of all those plugins to the wowdevs account. And if you feel any other plugins need to be transferred, please let me know. And it's 100% sure that we don't upload multiple plugins at the same time. I will upload one by one after getting approval."
+            },
+            {
+                "by": "WordPress Reviewer",
+                "date": "2025-09-04 11:06PM",
+                "msg": "Both wowdevs and bdkoder accounts are suspended because we can see there is a plugin called 'blockish' that has a wowdevs.com/wp-json/ link connected."
+            },
+            {
+                "by": "Shahidul Islam",
+                "date": "2025-09-04 11:06PM",
+                "msg": "This plugin used the wowdevs API for free and their support system, because I don't have enough money to build a support system and host an API within my domain and server. So I used the wowdevs API for free. If you want, I can remove that API connection from the plugin. But please let me know why both accounts are suspended. I think you can check the plugin code and see there is no malicious code or any other issues."
+            },
+            {
+                "by": "Shahidul Islam",
+                "date": "2025-09-04 11:06PM",
+                "msg": "These plugins are completly free and I don't have any premium version. So there is no way to earn money from these plugins. I just want to contribute to the WordPress community. If you want, then I can transfer them to wowdevs and even your accounts too. But you suspended both accounts and stop the whole process."
+            },
+
+        ];
+
+        function displayMessages(messages) {
+            const chatContainer = document.getElementById('chatMessages');
+            chatContainer.innerHTML = '';
+
+            messages.forEach(message => {
+                const messageDiv = document.createElement('div');
+                messageDiv.className = `message ${message.by === 'Shahidul Islam' ? 'user-message' : 'reviewer-message'}`;
+                
+                messageDiv.innerHTML = `
+                    <div class="message-header">
+                        <span class="sender">${message.by}</span>
+                        <span class="timestamp">${message.date}</span>
+                    </div>
+                    <div class="message-content">${message.msg}</div>
+                `;
+                
+                chatContainer.appendChild(messageDiv);
+            });
+        }
+
+        // Load messages when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            displayMessages(messages);
+        });
+    </script>
+</body>
+</html>
